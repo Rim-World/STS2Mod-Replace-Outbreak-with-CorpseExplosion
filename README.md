@@ -8,7 +8,7 @@ Replaces The Silent's "Outbreak" card in Slay the Spire 2 with "Corpse Explosion
 - 模组 ID：`CorpseExplosionReplacementMod`
 - 支持游戏：`0.111.1`（正式版）、`0.113.1`（beta）
 - 最低游戏版本：`0.111.1`
-- 开源地址：<https://github.com/Rim-World/STS2Mod-Replace-Outbreak-with-CorpseExplosion>
+- 仓库地址：<https://github.com/Rim-World/STS2Mod-Replace-Outbreak-with-CorpseExplosion>
 
 ## 功能
 
@@ -105,7 +105,7 @@ cd 9.SRC\CorpseExplosionReplacementMod
 
 ## 许可
 
-MIT，见 [`LICENSE`](LICENSE)。
+本项目原创代码与文档采用 [MITNC-1.0（MIT + No Claude）](https://github.com/the-shop/mitnc) 许可，许可证全文见 [`LICENSE`](LICENSE)。该许可基于 MIT 风格条款，排除了 Anthropic, PBC 及其关联方，并要求衍生作品保留相同的排除条款；它是源码可用许可，不是 OSI 认可的开源许可。
 
 ---
 
@@ -121,4 +121,4 @@ Replaces the Silent's "Outbreak" card with "Corpse Explosion" from Slay the Spir
 - `ind` and `ara` are not translated; the game falls back to English.
 - No dependencies. Build with .NET 9 + Godot 4.5.1 mono via `9.SRC/CorpseExplosionReplacementMod/build.ps1`.
 
-MIT licensed.
+Licensed under MITNC-1.0 (MIT + No Claude), a source-available license that is not OSI-approved. See [LICENSE](LICENSE) for the full text.
